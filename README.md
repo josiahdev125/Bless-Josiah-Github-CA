@@ -1,8 +1,5 @@
-\# My GitHub CA
-
-A practice project for learning Git and GitHub.
-
-\## Contributors 
-
-* Bless Josiah
+# My Github CA
+A practice project for learning Git and Github.
+## Contributors
+- Bless Josiah
 
